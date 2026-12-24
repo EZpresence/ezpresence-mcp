@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.EZpresence/ezpresence",
+  "title": "EZpresence: social media calendar and scheduler",
+  "description": "Schedule and publish Instagram, TikTok and YouTube posts from your AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.ezpresence.com/mcp",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.ezpresence.com" }
+  ]
+}

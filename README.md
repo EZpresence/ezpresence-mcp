@@ -7,7 +7,10 @@ EZpresence is a social media calendar and scheduler for small businesses, freela
 - **Server URL:** `https://mcp.ezpresence.com` (Streamable HTTP)
 - **Auth:** OAuth sign-in with your EZpresence account. No API key.
 - **Platforms:** Instagram, TikTok and YouTube. Facebook is coming soon.
-- **Pricing:** works on the Free plan (1 brand, 20 posts and stories a month). [See plans](https://www.ezpresence.com/pricing)
+- **Pricing:** works on the Free plan. [See plans](https://www.ezpresence.com/pricing)
+  - **Free:** 1 brand, 20 posts and stories a month
+  - **Plus:** $10 a month, up to 5 brands, unlimited posts
+  - **Max:** $30 a month, up to 20 brands, with 10,000 Studio Credits a month for making videos and images
 - **Help:** https://www.ezpresence.com/mcp/help
 - **Website:** https://www.ezpresence.com/mcp
 
